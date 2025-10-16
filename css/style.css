@@ -12,6 +12,9 @@ body{
     height: 100%;
 }
 
+.header {
+    padding: 30px 0 36px;
+}
 .header-inner{
     display:flex;
     align-items: center;
@@ -84,13 +87,14 @@ body{
     padding: 18px 30px;
     display: flex;
     justify-items: center;
+    justify-content: center
 }
 
-.hero-button-one{
+.hero-button-one {
     background: linear-gradient(180deg, #00A4CC 0%, #2766AE 100%);
 }
 
-.hero-button-two{
+.hero-button-two {
     background: linear-gradient(95.22deg, #00A4CC 6.7%, #2766AE 91.35%);
 }
 
